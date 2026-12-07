@@ -44,8 +44,8 @@ export default function SkillsSection() {
       </div>
 
       <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-        {skills.map((skill) => (
-          <SkillCard key={skill._id} skill={skill} />
+        {skills.map((skill, index) => (
+          <SkillCard key={skill._id} skill={skill} count={index + 1} />
         ))}
       </div>
     </section>
