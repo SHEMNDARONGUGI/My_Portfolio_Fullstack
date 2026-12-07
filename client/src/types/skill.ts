@@ -4,6 +4,7 @@ export interface Skill {
   description: string;
   createdAt: string;
   updatedAt: string;
+  count: number;
 }
 
 export interface SkillsResponse {
